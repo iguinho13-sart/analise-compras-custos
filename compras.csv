@@ -1,0 +1,601 @@
+data,insumo,fornecedor,quantidade,preco_unitario,valor_total
+2024-03-12,Álcool 70%,Fornecedor A,198,9.64,1908.72
+2024-08-02,Sacos de lixo,Fornecedor C,84,27.82,2336.88
+2024-05-31,Papel toalha,Fornecedor A,140,20.36,2850.4
+2024-10-20,Uniforme (camiseta),Fornecedor A,139,41.43,5758.7699999999995
+2024-11-09,Álcool 70%,Fornecedor A,31,10.2,316.2
+2024-02-28,Sacos de lixo,Fornecedor A,179,32.6,5835.400000000001
+2024-06-23,Álcool 70%,Fornecedor C,199,8.36,1663.6399999999999
+2024-05-10,Papel toalha,Fornecedor C,60,17.85,1071.0
+2024-03-29,Sacos de lixo,Fornecedor A,69,31.63,2182.47
+2024-12-11,Uniforme (camiseta),Fornecedor B,62,35.0,2170.0
+2024-09-20,Detergente,Fornecedor C,184,11.47,2110.48
+2024-02-19,Papel toalha,Fornecedor B,113,18.02,2036.26
+2024-02-23,Álcool 70%,Fornecedor B,115,9.05,1040.75
+2024-08-05,Álcool 70%,Fornecedor B,53,8.59,455.27
+2024-09-26,Detergente,Fornecedor B,104,12.8,1331.2
+2024-07-08,Uniforme (camiseta),Fornecedor C,49,32.77,1605.7300000000002
+2024-02-22,Sacos de lixo,Fornecedor A,33,32.51,1072.83
+2024-02-10,Detergente,Fornecedor A,166,13.02,2161.3199999999997
+2024-01-09,Sacos de lixo,Fornecedor A,97,31.42,3047.7400000000002
+2024-03-21,Luvas descartáveis,Fornecedor C,145,24.29,3522.0499999999997
+2024-09-17,Papel toalha,Fornecedor C,50,17.39,869.5
+2024-09-24,Álcool 70%,Fornecedor C,171,8.78,1501.3799999999999
+2024-08-03,Luvas descartáveis,Fornecedor C,46,22.78,1047.88
+2024-08-14,Papel toalha,Fornecedor B,110,19.18,2109.8
+2024-08-05,Uniforme (camiseta),Fornecedor C,151,33.77,5099.27
+2024-12-11,Papel toalha,Fornecedor A,51,20.64,1052.64
+2024-12-17,Álcool 70%,Fornecedor A,61,9.66,589.26
+2024-08-18,Sacos de lixo,Fornecedor B,152,29.04,4414.08
+2024-06-08,Papel toalha,Fornecedor A,80,19.4,1552.0
+2024-03-06,Papel toalha,Fornecedor C,179,16.08,2878.3199999999997
+2024-05-13,Sacos de lixo,Fornecedor B,37,30.97,1145.8899999999999
+2024-05-07,Álcool 70%,Fornecedor B,101,9.58,967.58
+2024-10-09,Luvas descartáveis,Fornecedor C,199,24.56,4887.44
+2024-12-24,Luvas descartáveis,Fornecedor A,164,29.2,4788.8
+2024-11-02,Luvas descartáveis,Fornecedor B,181,24.47,4429.07
+2024-08-20,Papel toalha,Fornecedor B,189,17.61,3328.29
+2024-02-21,Luvas descartáveis,Fornecedor B,21,26.91,565.11
+2024-04-22,Uniforme (camiseta),Fornecedor C,110,32.67,3593.7000000000003
+2024-01-02,Luvas descartáveis,Fornecedor A,139,27.08,3764.12
+2024-08-11,Álcool 70%,Fornecedor B,138,8.59,1185.42
+2024-06-20,Papel toalha,Fornecedor B,169,17.44,2947.36
+2024-07-21,Uniforme (camiseta),Fornecedor C,193,33.4,6446.2
+2024-10-06,Papel toalha,Fornecedor A,78,20.68,1613.04
+2024-08-27,Álcool 70%,Fornecedor B,153,9.29,1421.37
+2024-11-21,Luvas descartáveis,Fornecedor A,102,27.27,2781.54
+2024-12-11,Papel toalha,Fornecedor C,156,16.21,2528.76
+2024-05-07,Álcool 70%,Fornecedor C,48,8.05,386.40000000000003
+2024-05-30,Detergente,Fornecedor A,168,13.7,2301.6
+2024-09-08,Uniforme (camiseta),Fornecedor B,153,34.42,5266.26
+2024-01-02,Detergente,Fornecedor A,138,13.43,1853.34
+2024-01-09,Uniforme (camiseta),Fornecedor A,108,41.08,4436.639999999999
+2024-02-23,Papel toalha,Fornecedor C,129,17.58,2267.8199999999997
+2024-04-13,Luvas descartáveis,Fornecedor C,93,24.65,2292.45
+2024-04-08,Uniforme (camiseta),Fornecedor C,162,32.15,5208.3
+2024-12-03,Sacos de lixo,Fornecedor B,63,29.13,1835.1899999999998
+2024-06-09,Papel toalha,Fornecedor A,77,19.39,1493.03
+2024-05-14,Luvas descartáveis,Fornecedor B,154,24.81,3820.74
+2024-01-22,Luvas descartáveis,Fornecedor C,167,22.95,3832.65
+2024-09-20,Uniforme (camiseta),Fornecedor B,36,35.04,1261.44
+2024-04-06,Papel toalha,Fornecedor B,37,17.92,663.0400000000001
+2024-10-30,Luvas descartáveis,Fornecedor A,156,26.95,4204.2
+2024-01-17,Álcool 70%,Fornecedor C,181,8.69,1572.8899999999999
+2024-01-06,Álcool 70%,Fornecedor B,108,9.67,1044.36
+2024-12-14,Álcool 70%,Fornecedor A,55,10.63,584.6500000000001
+2024-04-25,Sacos de lixo,Fornecedor C,169,29.68,5015.92
+2024-10-07,Luvas descartáveis,Fornecedor C,63,22.36,1408.68
+2024-10-06,Detergente,Fornecedor C,123,11.31,1391.13
+2024-06-03,Uniforme (camiseta),Fornecedor C,139,31.18,4334.0199999999995
+2024-10-25,Detergente,Fornecedor A,185,14.0,2590.0
+2024-12-20,Sacos de lixo,Fornecedor B,59,31.66,1867.94
+2024-11-08,Luvas descartáveis,Fornecedor A,45,26.42,1188.9
+2024-05-21,Sacos de lixo,Fornecedor A,124,31.65,3924.6
+2024-08-02,Álcool 70%,Fornecedor B,95,8.66,822.7
+2024-07-08,Papel toalha,Fornecedor A,134,19.21,2574.1400000000003
+2024-10-31,Uniforme (camiseta),Fornecedor B,189,37.16,7023.24
+2024-04-10,Detergente,Fornecedor B,17,11.87,201.79
+2024-09-18,Sacos de lixo,Fornecedor A,118,33.31,3930.5800000000004
+2024-11-06,Álcool 70%,Fornecedor B,177,9.18,1624.86
+2024-04-15,Álcool 70%,Fornecedor A,167,10.65,1778.55
+2024-10-01,Papel toalha,Fornecedor A,101,19.84,2003.84
+2024-04-26,Detergente,Fornecedor C,71,10.85,770.35
+2024-05-01,Luvas descartáveis,Fornecedor A,10,26.33,263.29999999999995
+2024-03-29,Detergente,Fornecedor B,126,11.55,1455.3000000000002
+2024-03-09,Luvas descartáveis,Fornecedor A,31,28.76,891.5600000000001
+2024-06-02,Sacos de lixo,Fornecedor C,153,26.39,4037.67
+2024-10-11,Papel toalha,Fornecedor A,78,19.12,1491.3600000000001
+2024-07-22,Luvas descartáveis,Fornecedor B,153,26.53,4059.09
+2024-02-08,Detergente,Fornecedor B,109,12.17,1326.53
+2024-01-23,Luvas descartáveis,Fornecedor B,19,25.16,478.04
+2024-06-28,Uniforme (camiseta),Fornecedor A,147,41.01,6028.469999999999
+2024-09-13,Detergente,Fornecedor C,78,11.21,874.3800000000001
+2024-06-08,Sacos de lixo,Fornecedor C,93,29.61,2753.73
+2024-02-02,Álcool 70%,Fornecedor B,170,9.22,1567.4
+2024-09-24,Sacos de lixo,Fornecedor C,76,29.16,2216.16
+2024-02-12,Luvas descartáveis,Fornecedor A,53,28.45,1507.85
+2024-10-28,Sacos de lixo,Fornecedor A,139,32.27,4485.530000000001
+2024-08-02,Sacos de lixo,Fornecedor C,90,28.44,2559.6
+2024-03-30,Detergente,Fornecedor A,171,13.99,2392.29
+2024-11-09,Papel toalha,Fornecedor A,123,20.09,2471.07
+2024-08-04,Sacos de lixo,Fornecedor C,30,29.37,881.1
+2024-12-22,Sacos de lixo,Fornecedor A,161,33.7,5425.700000000001
+2024-02-05,Papel toalha,Fornecedor A,105,20.69,2172.4500000000003
+2024-07-01,Uniforme (camiseta),Fornecedor A,22,37.77,830.94
+2024-09-29,Luvas descartáveis,Fornecedor C,122,22.16,2703.52
+2024-07-05,Uniforme (camiseta),Fornecedor A,28,38.18,1069.04
+2024-03-16,Luvas descartáveis,Fornecedor A,18,29.36,528.48
+2024-02-21,Álcool 70%,Fornecedor B,92,9.34,859.28
+2024-03-09,Detergente,Fornecedor C,108,10.61,1145.8799999999999
+2024-02-22,Álcool 70%,Fornecedor A,160,10.12,1619.1999999999998
+2024-02-11,Luvas descartáveis,Fornecedor C,195,22.12,4313.400000000001
+2024-06-11,Uniforme (camiseta),Fornecedor C,84,30.82,2588.88
+2024-03-14,Detergente,Fornecedor C,195,10.69,2084.5499999999997
+2024-01-07,Álcool 70%,Fornecedor A,183,9.54,1745.82
+2024-10-09,Sacos de lixo,Fornecedor B,131,30.05,3936.55
+2024-12-04,Detergente,Fornecedor A,145,13.42,1945.9
+2024-05-24,Sacos de lixo,Fornecedor A,80,35.13,2810.4
+2024-03-10,Luvas descartáveis,Fornecedor A,168,28.82,4841.76
+2024-06-15,Papel toalha,Fornecedor A,100,19.78,1978.0
+2024-05-05,Detergente,Fornecedor B,182,11.92,2169.44
+2024-02-27,Sacos de lixo,Fornecedor B,157,30.33,4761.8099999999995
+2024-01-01,Álcool 70%,Fornecedor A,140,10.46,1464.4
+2024-11-07,Sacos de lixo,Fornecedor B,170,30.06,5110.2
+2024-02-13,Uniforme (camiseta),Fornecedor A,182,41.4,7534.8
+2024-03-20,Sacos de lixo,Fornecedor A,127,32.73,4156.71
+2024-06-12,Sacos de lixo,Fornecedor C,156,29.52,4605.12
+2024-08-20,Álcool 70%,Fornecedor A,58,10.08,584.64
+2024-02-23,Uniforme (camiseta),Fornecedor C,127,32.49,4126.2300000000005
+2024-01-12,Papel toalha,Fornecedor C,83,15.83,1313.89
+2024-12-13,Uniforme (camiseta),Fornecedor A,173,37.96,6567.08
+2024-01-28,Detergente,Fornecedor B,110,11.76,1293.6
+2024-05-24,Luvas descartáveis,Fornecedor C,170,23.94,4069.8
+2024-02-15,Sacos de lixo,Fornecedor A,44,34.29,1508.76
+2024-09-12,Sacos de lixo,Fornecedor B,56,32.2,1803.2000000000003
+2024-10-12,Luvas descartáveis,Fornecedor B,118,24.02,2834.36
+2024-03-05,Sacos de lixo,Fornecedor C,155,27.7,4293.5
+2024-03-03,Luvas descartáveis,Fornecedor C,95,23.63,2244.85
+2024-04-07,Papel toalha,Fornecedor C,114,16.96,1933.44
+2024-11-06,Papel toalha,Fornecedor C,15,16.32,244.8
+2024-05-12,Álcool 70%,Fornecedor A,111,10.09,1119.99
+2024-02-22,Papel toalha,Fornecedor A,174,20.32,3535.68
+2024-03-25,Detergente,Fornecedor B,87,11.99,1043.13
+2024-06-21,Luvas descartáveis,Fornecedor B,13,24.57,319.41
+2024-10-14,Uniforme (camiseta),Fornecedor A,43,39.94,1717.4199999999998
+2024-06-02,Álcool 70%,Fornecedor C,171,7.99,1366.29
+2024-11-01,Uniforme (camiseta),Fornecedor B,21,37.03,777.63
+2024-08-09,Luvas descartáveis,Fornecedor B,66,26.9,1775.3999999999999
+2024-07-25,Luvas descartáveis,Fornecedor C,94,21.94,2062.36
+2024-04-12,Uniforme (camiseta),Fornecedor B,175,36.91,6459.249999999999
+2024-04-07,Álcool 70%,Fornecedor B,91,8.96,815.3600000000001
+2024-11-03,Uniforme (camiseta),Fornecedor C,175,32.42,5673.5
+2024-09-03,Luvas descartáveis,Fornecedor C,115,23.04,2649.6
+2024-05-17,Papel toalha,Fornecedor A,193,21.25,4101.25
+2024-12-05,Luvas descartáveis,Fornecedor B,78,26.25,2047.5
+2024-07-23,Detergente,Fornecedor B,135,12.17,1642.95
+2024-04-20,Papel toalha,Fornecedor C,160,16.25,2600.0
+2024-12-25,Papel toalha,Fornecedor B,141,18.73,2640.93
+2024-06-03,Luvas descartáveis,Fornecedor C,102,24.46,2494.92
+2024-10-03,Detergente,Fornecedor A,14,12.87,180.17999999999998
+2024-11-21,Detergente,Fornecedor B,10,11.68,116.8
+2024-02-15,Sacos de lixo,Fornecedor A,43,32.88,1413.8400000000001
+2024-03-13,Luvas descartáveis,Fornecedor B,35,24.82,868.7
+2024-08-26,Luvas descartáveis,Fornecedor C,65,23.73,1542.45
+2024-03-01,Uniforme (camiseta),Fornecedor C,90,34.44,3099.6
+2024-12-20,Detergente,Fornecedor A,189,12.69,2398.41
+2024-03-18,Uniforme (camiseta),Fornecedor B,139,36.06,5012.34
+2024-11-07,Sacos de lixo,Fornecedor B,124,28.64,3551.36
+2024-12-28,Papel toalha,Fornecedor C,27,17.55,473.85
+2024-01-15,Detergente,Fornecedor B,128,12.23,1565.44
+2024-09-29,Sacos de lixo,Fornecedor B,95,30.7,2916.5
+2024-05-24,Detergente,Fornecedor B,22,11.59,254.98
+2024-03-07,Álcool 70%,Fornecedor A,118,10.28,1213.04
+2024-02-03,Detergente,Fornecedor C,120,11.33,1359.6
+2024-04-10,Luvas descartáveis,Fornecedor C,15,22.98,344.7
+2024-11-10,Álcool 70%,Fornecedor B,118,9.26,1092.68
+2024-05-29,Uniforme (camiseta),Fornecedor A,30,41.25,1237.5
+2024-01-04,Uniforme (camiseta),Fornecedor B,103,34.37,3540.1099999999997
+2024-04-04,Papel toalha,Fornecedor B,161,17.77,2860.97
+2024-01-31,Luvas descartáveis,Fornecedor C,49,22.0,1078.0
+2024-08-07,Sacos de lixo,Fornecedor C,84,29.44,2472.96
+2024-04-03,Álcool 70%,Fornecedor C,188,8.75,1645.0
+2024-07-21,Uniforme (camiseta),Fornecedor A,145,40.17,5824.650000000001
+2024-05-12,Detergente,Fornecedor C,79,11.69,923.51
+2024-07-30,Detergente,Fornecedor B,29,12.51,362.79
+2024-05-21,Luvas descartáveis,Fornecedor C,73,23.96,1749.0800000000002
+2024-12-21,Uniforme (camiseta),Fornecedor A,86,39.11,3363.46
+2024-06-26,Papel toalha,Fornecedor C,19,15.84,300.96
+2024-01-13,Sacos de lixo,Fornecedor C,177,28.19,4989.63
+2024-11-24,Detergente,Fornecedor A,26,12.78,332.28
+2024-02-07,Luvas descartáveis,Fornecedor C,172,23.26,4000.7200000000003
+2024-11-13,Uniforme (camiseta),Fornecedor C,197,34.48,6792.5599999999995
+2024-05-16,Álcool 70%,Fornecedor B,171,8.7,1487.6999999999998
+2024-10-22,Álcool 70%,Fornecedor C,73,7.94,579.62
+2024-12-26,Uniforme (camiseta),Fornecedor A,23,37.27,857.21
+2024-06-13,Álcool 70%,Fornecedor B,14,9.52,133.28
+2024-03-02,Papel toalha,Fornecedor C,141,17.1,2411.1000000000004
+2024-10-22,Luvas descartáveis,Fornecedor A,81,28.23,2286.63
+2024-12-18,Uniforme (camiseta),Fornecedor C,32,33.2,1062.4
+2024-11-04,Luvas descartáveis,Fornecedor A,113,27.4,3096.2
+2024-05-13,Papel toalha,Fornecedor C,76,15.98,1214.48
+2024-01-15,Papel toalha,Fornecedor B,120,17.43,2091.6
+2024-08-18,Sacos de lixo,Fornecedor A,164,33.64,5516.96
+2024-04-06,Álcool 70%,Fornecedor A,164,9.6,1574.3999999999999
+2024-11-17,Luvas descartáveis,Fornecedor B,19,24.41,463.79
+2024-04-27,Sacos de lixo,Fornecedor C,47,28.93,1359.71
+2024-12-30,Sacos de lixo,Fornecedor C,189,27.58,5212.62
+2024-11-19,Sacos de lixo,Fornecedor A,85,33.44,2842.3999999999996
+2024-04-24,Sacos de lixo,Fornecedor B,173,28.55,4939.150000000001
+2024-03-09,Álcool 70%,Fornecedor B,157,8.84,1387.8799999999999
+2024-02-07,Papel toalha,Fornecedor B,143,19.23,2749.89
+2024-08-05,Detergente,Fornecedor B,150,12.36,1854.0
+2024-04-20,Uniforme (camiseta),Fornecedor B,113,36.03,4071.3900000000003
+2024-12-21,Álcool 70%,Fornecedor C,77,8.87,682.9899999999999
+2024-04-15,Sacos de lixo,Fornecedor A,101,34.38,3472.38
+2024-01-29,Detergente,Fornecedor A,49,13.27,650.23
+2024-09-13,Luvas descartáveis,Fornecedor B,55,26.71,1469.05
+2024-06-30,Sacos de lixo,Fornecedor A,66,32.06,2115.96
+2024-05-28,Luvas descartáveis,Fornecedor C,184,22.78,4191.52
+2024-11-08,Luvas descartáveis,Fornecedor A,126,27.32,3442.32
+2024-08-31,Detergente,Fornecedor A,34,12.74,433.16
+2024-07-28,Detergente,Fornecedor C,171,11.81,2019.51
+2024-12-29,Papel toalha,Fornecedor A,188,20.32,3820.16
+2024-07-16,Uniforme (camiseta),Fornecedor A,97,39.07,3789.79
+2024-05-29,Luvas descartáveis,Fornecedor A,163,28.92,4713.96
+2024-12-02,Álcool 70%,Fornecedor B,93,9.33,867.69
+2024-12-07,Luvas descartáveis,Fornecedor A,72,28.12,2024.64
+2024-08-11,Sacos de lixo,Fornecedor A,150,32.64,4896.0
+2024-07-29,Uniforme (camiseta),Fornecedor C,71,32.38,2298.98
+2024-10-12,Uniforme (camiseta),Fornecedor A,153,39.7,6074.1
+2024-06-23,Papel toalha,Fornecedor B,122,17.79,2170.38
+2024-11-14,Detergente,Fornecedor B,141,12.27,1730.07
+2024-05-10,Luvas descartáveis,Fornecedor A,41,26.39,1081.99
+2024-06-10,Detergente,Fornecedor B,133,12.8,1702.4
+2024-10-14,Luvas descartáveis,Fornecedor C,187,24.78,4633.860000000001
+2024-11-18,Sacos de lixo,Fornecedor A,196,33.72,6609.12
+2024-08-16,Sacos de lixo,Fornecedor B,76,29.82,2266.32
+2024-09-20,Papel toalha,Fornecedor A,171,20.24,3461.0399999999995
+2024-10-28,Papel toalha,Fornecedor B,153,18.51,2832.03
+2024-08-10,Álcool 70%,Fornecedor A,64,9.59,613.76
+2024-06-09,Detergente,Fornecedor C,160,11.4,1824.0
+2024-02-05,Sacos de lixo,Fornecedor C,38,26.66,1013.08
+2024-10-29,Álcool 70%,Fornecedor B,157,9.59,1505.6299999999999
+2024-07-13,Papel toalha,Fornecedor B,128,19.03,2435.84
+2024-09-12,Álcool 70%,Fornecedor A,146,9.85,1438.1
+2024-12-07,Detergente,Fornecedor A,117,13.05,1526.8500000000001
+2024-02-28,Luvas descartáveis,Fornecedor B,137,25.59,3505.83
+2024-01-14,Luvas descartáveis,Fornecedor B,18,23.82,428.76
+2024-07-19,Detergente,Fornecedor A,31,13.23,410.13
+2024-01-29,Papel toalha,Fornecedor B,118,19.4,2289.2
+2024-11-21,Detergente,Fornecedor C,155,11.47,1777.8500000000001
+2024-02-03,Sacos de lixo,Fornecedor B,26,30.75,799.5
+2024-03-16,Sacos de lixo,Fornecedor A,96,33.48,3214.08
+2024-01-27,Sacos de lixo,Fornecedor B,66,29.05,1917.3
+2024-09-24,Uniforme (camiseta),Fornecedor C,62,33.09,2051.5800000000004
+2024-07-08,Detergente,Fornecedor A,131,13.98,1831.38
+2024-12-28,Uniforme (camiseta),Fornecedor B,60,34.01,2040.6
+2024-05-28,Sacos de lixo,Fornecedor C,20,27.1,542.0
+2024-08-19,Papel toalha,Fornecedor A,63,20.67,1302.21
+2024-09-02,Detergente,Fornecedor C,159,11.44,1818.9599999999998
+2024-08-26,Sacos de lixo,Fornecedor A,157,32.51,5104.07
+2024-12-02,Papel toalha,Fornecedor C,199,17.54,3490.46
+2024-07-19,Papel toalha,Fornecedor A,163,19.21,3131.23
+2024-10-22,Detergente,Fornecedor A,26,13.13,341.38
+2024-04-13,Luvas descartáveis,Fornecedor A,51,28.65,1461.1499999999999
+2024-08-16,Luvas descartáveis,Fornecedor C,117,22.08,2583.3599999999997
+2024-12-19,Álcool 70%,Fornecedor C,21,8.16,171.36
+2024-10-31,Papel toalha,Fornecedor A,198,19.05,3771.9
+2024-10-29,Luvas descartáveis,Fornecedor B,21,25.99,545.79
+2024-05-28,Uniforme (camiseta),Fornecedor C,90,33.66,3029.3999999999996
+2024-07-18,Sacos de lixo,Fornecedor B,34,30.99,1053.6599999999999
+2024-02-28,Detergente,Fornecedor A,163,13.65,2224.9500000000003
+2024-10-14,Luvas descartáveis,Fornecedor A,19,28.52,541.88
+2024-03-26,Luvas descartáveis,Fornecedor C,144,23.51,3385.44
+2024-05-16,Uniforme (camiseta),Fornecedor C,124,33.51,4155.24
+2024-03-22,Detergente,Fornecedor C,125,11.84,1480.0
+2024-04-12,Papel toalha,Fornecedor B,26,18.32,476.32
+2024-04-17,Uniforme (camiseta),Fornecedor C,197,32.12,6327.639999999999
+2024-06-19,Sacos de lixo,Fornecedor B,177,31.95,5655.15
+2024-02-08,Detergente,Fornecedor C,24,11.07,265.68
+2024-07-28,Luvas descartáveis,Fornecedor A,170,28.49,4843.3
+2024-11-06,Sacos de lixo,Fornecedor B,179,31.92,5713.68
+2024-09-25,Detergente,Fornecedor B,150,11.4,1710.0
+2024-10-28,Detergente,Fornecedor C,38,10.59,402.42
+2024-09-01,Uniforme (camiseta),Fornecedor A,194,38.59,7486.460000000001
+2024-12-24,Álcool 70%,Fornecedor C,93,8.29,770.9699999999999
+2024-01-03,Sacos de lixo,Fornecedor A,182,32.37,5891.339999999999
+2024-05-25,Uniforme (camiseta),Fornecedor B,199,37.13,7388.870000000001
+2024-03-13,Sacos de lixo,Fornecedor A,152,32.54,4946.08
+2024-05-19,Luvas descartáveis,Fornecedor A,196,28.55,5595.8
+2024-07-16,Detergente,Fornecedor A,48,13.89,666.72
+2024-08-13,Uniforme (camiseta),Fornecedor C,162,34.37,5567.94
+2024-12-14,Álcool 70%,Fornecedor C,72,8.3,597.6
+2024-12-31,Uniforme (camiseta),Fornecedor A,83,40.73,3380.5899999999997
+2024-08-28,Papel toalha,Fornecedor B,12,18.0,216.0
+2024-02-16,Uniforme (camiseta),Fornecedor A,186,36.86,6855.96
+2024-08-28,Luvas descartáveis,Fornecedor C,70,23.64,1654.8
+2024-12-03,Papel toalha,Fornecedor B,71,18.31,1300.01
+2024-09-25,Luvas descartáveis,Fornecedor C,129,24.29,3133.41
+2024-03-08,Sacos de lixo,Fornecedor C,151,26.35,3978.8500000000004
+2024-11-18,Sacos de lixo,Fornecedor B,132,30.28,3996.96
+2024-08-13,Álcool 70%,Fornecedor A,85,10.55,896.7500000000001
+2024-01-25,Detergente,Fornecedor A,14,13.1,183.4
+2024-05-03,Papel toalha,Fornecedor C,47,16.34,767.98
+2024-02-06,Papel toalha,Fornecedor A,69,18.94,1306.8600000000001
+2024-04-23,Sacos de lixo,Fornecedor A,49,35.6,1744.4
+2024-07-04,Sacos de lixo,Fornecedor B,76,30.81,2341.56
+2024-10-15,Detergente,Fornecedor C,15,11.73,175.95000000000002
+2024-10-30,Papel toalha,Fornecedor A,178,19.21,3419.38
+2024-06-29,Sacos de lixo,Fornecedor C,179,27.08,4847.32
+2024-07-06,Álcool 70%,Fornecedor C,16,8.62,137.92
+2024-09-05,Sacos de lixo,Fornecedor C,40,29.67,1186.8000000000002
+2024-06-06,Detergente,Fornecedor B,48,12.68,608.64
+2024-01-12,Detergente,Fornecedor B,48,12.7,609.5999999999999
+2024-04-22,Detergente,Fornecedor A,26,13.6,353.59999999999997
+2024-11-21,Detergente,Fornecedor A,167,13.88,2317.96
+2024-11-14,Detergente,Fornecedor A,165,14.19,2341.35
+2024-10-04,Álcool 70%,Fornecedor C,157,8.87,1392.59
+2024-07-10,Álcool 70%,Fornecedor B,26,9.66,251.16
+2024-07-11,Álcool 70%,Fornecedor B,31,9.38,290.78000000000003
+2024-09-26,Detergente,Fornecedor C,184,11.71,2154.6400000000003
+2024-01-07,Sacos de lixo,Fornecedor C,38,26.69,1014.22
+2024-03-19,Papel toalha,Fornecedor A,169,19.64,3319.1600000000003
+2024-01-26,Papel toalha,Fornecedor C,183,17.2,3147.6
+2024-04-08,Detergente,Fornecedor A,150,14.16,2124.0
+2024-10-11,Luvas descartáveis,Fornecedor C,166,23.43,3889.38
+2024-03-24,Papel toalha,Fornecedor B,31,18.91,586.21
+2024-08-23,Papel toalha,Fornecedor C,193,17.6,3396.8
+2024-12-22,Álcool 70%,Fornecedor A,196,10.62,2081.52
+2024-09-13,Álcool 70%,Fornecedor B,67,9.44,632.48
+2024-06-11,Álcool 70%,Fornecedor B,73,8.82,643.86
+2024-09-30,Luvas descartáveis,Fornecedor A,24,28.68,688.3199999999999
+2024-05-24,Álcool 70%,Fornecedor C,102,8.91,908.82
+2024-02-19,Sacos de lixo,Fornecedor C,140,27.85,3899.0
+2024-02-15,Sacos de lixo,Fornecedor A,24,35.26,846.24
+2024-09-29,Luvas descartáveis,Fornecedor B,135,24.13,3257.5499999999997
+2024-11-14,Álcool 70%,Fornecedor A,126,9.66,1217.16
+2024-07-27,Detergente,Fornecedor C,81,11.9,963.9
+2024-12-03,Sacos de lixo,Fornecedor B,119,31.15,3706.85
+2024-10-15,Uniforme (camiseta),Fornecedor C,111,33.5,3718.5
+2024-03-28,Luvas descartáveis,Fornecedor C,50,23.29,1164.5
+2024-03-20,Luvas descartáveis,Fornecedor A,63,28.17,1774.71
+2024-08-29,Uniforme (camiseta),Fornecedor A,106,39.38,4174.280000000001
+2024-03-17,Detergente,Fornecedor A,125,12.69,1586.25
+2024-06-14,Detergente,Fornecedor B,112,11.9,1332.8
+2024-05-22,Detergente,Fornecedor B,115,12.48,1435.2
+2024-11-12,Álcool 70%,Fornecedor A,132,10.63,1403.16
+2024-12-24,Uniforme (camiseta),Fornecedor A,169,41.26,6972.94
+2024-11-23,Luvas descartáveis,Fornecedor B,187,26.79,5009.73
+2024-04-20,Álcool 70%,Fornecedor B,136,9.47,1287.92
+2024-01-03,Papel toalha,Fornecedor B,136,19.01,2585.36
+2024-01-12,Luvas descartáveis,Fornecedor B,96,25.18,2417.2799999999997
+2024-08-30,Álcool 70%,Fornecedor A,131,10.02,1312.62
+2024-06-21,Papel toalha,Fornecedor C,145,16.74,2427.2999999999997
+2024-10-14,Sacos de lixo,Fornecedor C,60,27.78,1666.8000000000002
+2024-07-29,Álcool 70%,Fornecedor B,159,8.57,1362.63
+2024-07-20,Sacos de lixo,Fornecedor A,44,33.47,1472.6799999999998
+2024-07-25,Sacos de lixo,Fornecedor A,106,33.14,3512.84
+2024-06-07,Álcool 70%,Fornecedor A,195,10.52,2051.4
+2024-12-29,Sacos de lixo,Fornecedor A,135,32.83,4432.05
+2024-04-05,Álcool 70%,Fornecedor B,114,9.56,1089.8400000000001
+2024-08-15,Álcool 70%,Fornecedor B,75,9.4,705.0
+2024-08-30,Detergente,Fornecedor B,124,12.42,1540.08
+2024-05-10,Detergente,Fornecedor B,27,11.96,322.92
+2024-10-08,Sacos de lixo,Fornecedor C,17,27.07,460.19
+2024-01-14,Álcool 70%,Fornecedor B,87,8.76,762.12
+2024-02-10,Detergente,Fornecedor C,71,11.08,786.68
+2024-08-18,Uniforme (camiseta),Fornecedor A,93,38.8,3608.3999999999996
+2024-12-10,Detergente,Fornecedor C,37,10.72,396.64000000000004
+2024-06-12,Detergente,Fornecedor C,54,11.43,617.22
+2024-09-26,Papel toalha,Fornecedor B,89,17.27,1537.03
+2024-12-15,Detergente,Fornecedor A,114,13.12,1495.6799999999998
+2024-06-19,Luvas descartáveis,Fornecedor A,10,27.01,270.1
+2024-04-30,Luvas descartáveis,Fornecedor B,116,24.29,2817.64
+2024-06-13,Sacos de lixo,Fornecedor C,58,28.6,1658.8000000000002
+2024-04-17,Luvas descartáveis,Fornecedor C,198,24.45,4841.099999999999
+2024-10-19,Álcool 70%,Fornecedor B,29,9.7,281.29999999999995
+2024-02-04,Detergente,Fornecedor A,68,13.64,927.52
+2024-07-24,Sacos de lixo,Fornecedor A,21,33.53,704.13
+2024-09-07,Detergente,Fornecedor A,52,13.36,694.72
+2024-10-11,Uniforme (camiseta),Fornecedor B,194,34.72,6735.679999999999
+2024-10-20,Papel toalha,Fornecedor B,93,17.9,1664.6999999999998
+2024-08-21,Uniforme (camiseta),Fornecedor A,133,37.29,4959.57
+2024-09-20,Detergente,Fornecedor A,166,12.7,2108.2
+2024-06-23,Uniforme (camiseta),Fornecedor A,43,41.4,1780.2
+2024-04-23,Luvas descartáveis,Fornecedor C,154,24.78,3816.1200000000003
+2024-03-16,Detergente,Fornecedor C,81,11.31,916.11
+2024-01-01,Luvas descartáveis,Fornecedor B,156,26.74,4171.44
+2024-12-26,Uniforme (camiseta),Fornecedor A,99,39.91,3951.0899999999997
+2024-03-03,Uniforme (camiseta),Fornecedor B,82,37.8,3099.6
+2024-09-25,Luvas descartáveis,Fornecedor A,82,29.68,2433.7599999999998
+2024-11-19,Sacos de lixo,Fornecedor A,107,32.59,3487.1300000000006
+2024-04-11,Sacos de lixo,Fornecedor B,28,29.78,833.84
+2024-10-05,Uniforme (camiseta),Fornecedor B,92,36.72,3378.24
+2024-11-05,Sacos de lixo,Fornecedor C,98,27.57,2701.86
+2024-07-17,Sacos de lixo,Fornecedor C,152,28.48,4328.96
+2024-10-31,Sacos de lixo,Fornecedor C,44,27.61,1214.84
+2024-12-20,Álcool 70%,Fornecedor B,119,8.64,1028.16
+2024-09-21,Uniforme (camiseta),Fornecedor B,12,36.71,440.52
+2024-04-26,Sacos de lixo,Fornecedor B,163,32.21,5250.2300000000005
+2024-10-19,Luvas descartáveis,Fornecedor A,53,27.55,1460.15
+2024-12-08,Álcool 70%,Fornecedor C,79,8.29,654.91
+2024-01-21,Uniforme (camiseta),Fornecedor B,160,36.51,5841.599999999999
+2024-04-26,Papel toalha,Fornecedor C,133,17.66,2348.78
+2024-11-19,Luvas descartáveis,Fornecedor C,30,22.99,689.6999999999999
+2024-11-29,Sacos de lixo,Fornecedor B,134,29.26,3920.84
+2024-01-27,Álcool 70%,Fornecedor A,166,9.77,1621.82
+2024-04-15,Álcool 70%,Fornecedor C,173,8.49,1468.77
+2024-03-17,Uniforme (camiseta),Fornecedor B,141,35.07,4944.87
+2024-09-19,Detergente,Fornecedor A,104,13.44,1397.76
+2024-06-07,Álcool 70%,Fornecedor B,80,9.49,759.2
+2024-02-05,Luvas descartáveis,Fornecedor B,93,24.35,2264.55
+2024-06-20,Álcool 70%,Fornecedor B,129,9.49,1224.21
+2024-05-20,Sacos de lixo,Fornecedor B,128,28.94,3704.32
+2024-08-07,Uniforme (camiseta),Fornecedor B,146,35.59,5196.14
+2024-04-30,Detergente,Fornecedor A,134,13.65,1829.1000000000001
+2024-10-19,Detergente,Fornecedor A,77,12.95,997.15
+2024-06-15,Detergente,Fornecedor C,98,11.71,1147.5800000000002
+2024-08-29,Detergente,Fornecedor C,78,11.38,887.6400000000001
+2024-06-09,Luvas descartáveis,Fornecedor C,128,24.45,3129.6
+2024-10-19,Sacos de lixo,Fornecedor A,152,32.12,4882.24
+2024-05-17,Papel toalha,Fornecedor C,87,16.91,1471.17
+2024-09-14,Sacos de lixo,Fornecedor A,73,31.6,2306.8
+2024-11-18,Papel toalha,Fornecedor C,51,17.23,878.73
+2024-08-28,Uniforme (camiseta),Fornecedor A,33,40.17,1325.6100000000001
+2024-08-05,Álcool 70%,Fornecedor B,111,8.67,962.37
+2024-02-05,Detergente,Fornecedor C,106,11.6,1229.6
+2024-12-18,Álcool 70%,Fornecedor C,132,8.3,1095.6000000000001
+2024-09-25,Uniforme (camiseta),Fornecedor A,58,39.66,2300.2799999999997
+2024-01-27,Álcool 70%,Fornecedor B,169,9.33,1576.77
+2024-03-07,Sacos de lixo,Fornecedor B,53,30.81,1632.9299999999998
+2024-11-21,Sacos de lixo,Fornecedor B,139,29.8,4142.2
+2024-10-17,Álcool 70%,Fornecedor B,107,8.97,959.7900000000001
+2024-02-05,Uniforme (camiseta),Fornecedor B,86,35.81,3079.6600000000003
+2024-11-06,Sacos de lixo,Fornecedor C,115,28.93,3326.95
+2024-01-12,Uniforme (camiseta),Fornecedor B,154,35.3,5436.2
+2024-08-24,Álcool 70%,Fornecedor C,32,8.86,283.52
+2024-01-05,Álcool 70%,Fornecedor C,113,8.03,907.3899999999999
+2024-05-28,Álcool 70%,Fornecedor A,93,10.49,975.57
+2024-08-18,Uniforme (camiseta),Fornecedor B,41,33.66,1380.06
+2024-02-07,Luvas descartáveis,Fornecedor A,151,29.08,4391.08
+2024-08-24,Álcool 70%,Fornecedor A,75,9.7,727.5
+2024-09-05,Luvas descartáveis,Fornecedor A,84,27.36,2298.24
+2024-07-14,Papel toalha,Fornecedor B,64,18.15,1161.6
+2024-05-22,Uniforme (camiseta),Fornecedor C,95,33.88,3218.6000000000004
+2024-01-12,Álcool 70%,Fornecedor A,58,9.91,574.78
+2024-10-17,Detergente,Fornecedor B,167,12.68,2117.56
+2024-03-07,Detergente,Fornecedor B,89,12.53,1115.1699999999998
+2024-06-11,Álcool 70%,Fornecedor B,75,8.64,648.0
+2024-07-24,Papel toalha,Fornecedor B,29,17.62,510.98
+2024-10-07,Detergente,Fornecedor B,63,12.68,798.84
+2024-04-19,Luvas descartáveis,Fornecedor C,89,23.31,2074.5899999999997
+2024-01-25,Uniforme (camiseta),Fornecedor B,150,34.05,5107.5
+2024-01-25,Sacos de lixo,Fornecedor B,88,28.77,2531.7599999999998
+2024-10-14,Álcool 70%,Fornecedor A,137,10.11,1385.07
+2024-01-20,Álcool 70%,Fornecedor A,155,10.61,1644.55
+2024-12-14,Sacos de lixo,Fornecedor C,52,28.52,1483.04
+2024-10-13,Uniforme (camiseta),Fornecedor B,14,36.21,506.94
+2024-05-09,Papel toalha,Fornecedor B,135,18.18,2454.3
+2024-02-25,Papel toalha,Fornecedor B,92,17.24,1586.08
+2024-06-04,Luvas descartáveis,Fornecedor C,199,22.07,4391.93
+2024-09-08,Uniforme (camiseta),Fornecedor C,106,31.33,3320.98
+2024-04-10,Álcool 70%,Fornecedor C,112,8.11,908.3199999999999
+2024-05-03,Álcool 70%,Fornecedor A,175,10.21,1786.7500000000002
+2024-07-09,Detergente,Fornecedor C,71,11.62,825.02
+2024-04-01,Sacos de lixo,Fornecedor C,23,27.54,633.42
+2024-07-01,Sacos de lixo,Fornecedor A,139,34.65,4816.349999999999
+2024-08-17,Uniforme (camiseta),Fornecedor C,88,32.34,2845.92
+2024-03-05,Sacos de lixo,Fornecedor B,22,31.16,685.52
+2024-07-31,Sacos de lixo,Fornecedor B,190,29.44,5593.6
+2024-06-12,Detergente,Fornecedor A,197,14.19,2795.43
+2024-09-12,Papel toalha,Fornecedor C,192,16.81,3227.5199999999995
+2024-02-03,Sacos de lixo,Fornecedor B,61,29.0,1769.0
+2024-08-20,Álcool 70%,Fornecedor B,189,9.11,1721.79
+2024-02-11,Sacos de lixo,Fornecedor B,150,30.03,4504.5
+2024-04-29,Luvas descartáveis,Fornecedor A,146,26.49,3867.54
+2024-02-17,Luvas descartáveis,Fornecedor A,38,29.02,1102.76
+2024-08-19,Luvas descartáveis,Fornecedor B,30,26.77,803.1
+2024-09-20,Álcool 70%,Fornecedor C,196,8.4,1646.4
+2024-12-08,Uniforme (camiseta),Fornecedor A,97,39.65,3846.0499999999997
+2024-03-27,Sacos de lixo,Fornecedor C,110,26.6,2926.0
+2024-04-18,Sacos de lixo,Fornecedor A,188,34.55,6495.4
+2024-10-03,Papel toalha,Fornecedor A,67,21.27,1425.09
+2024-07-29,Uniforme (camiseta),Fornecedor C,144,34.65,4989.599999999999
+2024-09-17,Papel toalha,Fornecedor C,14,16.11,225.54
+2024-11-15,Uniforme (camiseta),Fornecedor B,147,36.73,5399.3099999999995
+2024-08-07,Uniforme (camiseta),Fornecedor C,90,30.93,2783.7
+2024-02-18,Luvas descartáveis,Fornecedor A,45,27.49,1237.05
+2024-08-04,Uniforme (camiseta),Fornecedor B,131,33.57,4397.67
+2024-05-28,Uniforme (camiseta),Fornecedor C,173,34.64,5992.72
+2024-09-25,Álcool 70%,Fornecedor C,190,8.92,1694.8
+2024-09-27,Álcool 70%,Fornecedor B,26,8.7,226.2
+2024-11-10,Detergente,Fornecedor C,87,10.62,923.9399999999999
+2024-10-04,Álcool 70%,Fornecedor B,167,9.27,1548.09
+2024-06-22,Álcool 70%,Fornecedor A,122,10.27,1252.94
+2024-08-09,Sacos de lixo,Fornecedor C,128,28.63,3664.64
+2024-05-28,Luvas descartáveis,Fornecedor A,150,28.07,4210.5
+2024-10-28,Uniforme (camiseta),Fornecedor A,113,41.47,4686.11
+2024-08-11,Uniforme (camiseta),Fornecedor C,95,31.35,2978.25
+2024-12-13,Uniforme (camiseta),Fornecedor C,38,31.72,1205.36
+2024-07-31,Sacos de lixo,Fornecedor B,189,28.92,5465.88
+2024-03-28,Papel toalha,Fornecedor B,53,17.6,932.8000000000001
+2024-07-07,Sacos de lixo,Fornecedor B,106,30.61,3244.66
+2024-01-23,Papel toalha,Fornecedor C,166,15.96,2649.36
+2024-10-07,Uniforme (camiseta),Fornecedor C,137,33.01,4522.37
+2024-07-04,Sacos de lixo,Fornecedor C,153,26.8,4100.400000000001
+2024-04-13,Luvas descartáveis,Fornecedor A,73,29.28,2137.44
+2024-01-10,Detergente,Fornecedor B,158,11.72,1851.76
+2024-03-06,Uniforme (camiseta),Fornecedor C,178,33.16,5902.48
+2024-03-26,Sacos de lixo,Fornecedor A,99,33.73,3339.2699999999995
+2024-01-14,Detergente,Fornecedor B,130,12.7,1651.0
+2024-03-15,Detergente,Fornecedor A,153,13.17,2015.01
+2024-11-07,Papel toalha,Fornecedor C,110,16.39,1802.9
+2024-01-20,Detergente,Fornecedor C,147,11.13,1636.1100000000001
+2024-08-17,Uniforme (camiseta),Fornecedor C,63,31.17,1963.71
+2024-09-16,Sacos de lixo,Fornecedor B,197,30.92,6091.240000000001
+2024-04-28,Luvas descartáveis,Fornecedor A,80,26.46,2116.8
+2024-08-03,Álcool 70%,Fornecedor A,89,10.23,910.47
+2024-09-10,Detergente,Fornecedor C,33,11.5,379.5
+2024-06-07,Detergente,Fornecedor B,197,12.66,2494.02
+2024-12-31,Álcool 70%,Fornecedor C,159,8.4,1335.6000000000001
+2024-04-26,Sacos de lixo,Fornecedor B,168,32.33,5431.44
+2024-08-15,Álcool 70%,Fornecedor C,103,8.34,859.02
+2024-11-14,Luvas descartáveis,Fornecedor C,125,22.56,2820.0
+2024-10-29,Luvas descartáveis,Fornecedor C,66,24.25,1600.5
+2024-07-16,Álcool 70%,Fornecedor B,13,9.3,120.9
+2024-07-16,Álcool 70%,Fornecedor C,56,7.99,447.44
+2024-03-30,Uniforme (camiseta),Fornecedor C,153,33.69,5154.57
+2024-05-17,Sacos de lixo,Fornecedor A,59,33.78,1993.02
+2024-12-15,Papel toalha,Fornecedor A,127,20.61,2617.47
+2024-12-30,Sacos de lixo,Fornecedor B,60,30.52,1831.2
+2024-10-28,Sacos de lixo,Fornecedor C,163,27.15,4425.45
+2024-02-18,Papel toalha,Fornecedor A,158,20.98,3314.84
+2024-03-30,Detergente,Fornecedor A,13,13.75,178.75
+2024-05-08,Uniforme (camiseta),Fornecedor C,33,34.37,1134.2099999999998
+2024-06-22,Luvas descartáveis,Fornecedor B,69,23.94,1651.8600000000001
+2024-05-31,Álcool 70%,Fornecedor A,45,10.37,466.65
+2024-04-15,Sacos de lixo,Fornecedor B,167,29.6,4943.2
+2024-08-07,Uniforme (camiseta),Fornecedor C,23,31.62,727.26
+2024-08-04,Detergente,Fornecedor B,79,12.07,953.53
+2024-07-02,Álcool 70%,Fornecedor A,116,10.03,1163.48
+2024-01-21,Álcool 70%,Fornecedor B,187,9.61,1797.07
+2024-05-06,Luvas descartáveis,Fornecedor C,152,22.89,3479.28
+2024-05-22,Detergente,Fornecedor C,185,11.87,2195.95
+2024-05-21,Sacos de lixo,Fornecedor B,66,31.73,2094.18
+2024-03-09,Sacos de lixo,Fornecedor B,140,32.32,4524.8
+2024-12-10,Detergente,Fornecedor A,94,13.51,1269.94
+2024-06-09,Álcool 70%,Fornecedor A,187,9.64,1802.68
+2024-11-22,Sacos de lixo,Fornecedor C,95,27.12,2576.4
+2024-03-01,Luvas descartáveis,Fornecedor A,107,29.63,3170.41
+2024-03-26,Álcool 70%,Fornecedor B,186,9.18,1707.48
+2024-07-16,Luvas descartáveis,Fornecedor B,107,24.02,2570.14
+2024-01-02,Luvas descartáveis,Fornecedor B,31,24.29,752.99
+2024-05-23,Luvas descartáveis,Fornecedor B,121,24.07,2912.4700000000003
+2024-03-16,Papel toalha,Fornecedor A,97,20.74,2011.7799999999997
+2024-07-10,Uniforme (camiseta),Fornecedor C,72,32.51,2340.72
+2024-06-02,Luvas descartáveis,Fornecedor C,136,24.46,3326.56
+2024-05-22,Álcool 70%,Fornecedor B,129,9.43,1216.47
+2024-04-01,Sacos de lixo,Fornecedor C,23,29.38,675.74
+2024-02-27,Papel toalha,Fornecedor A,37,19.97,738.89
+2024-09-04,Detergente,Fornecedor A,140,12.59,1762.6
+2024-08-14,Álcool 70%,Fornecedor A,15,9.91,148.65
+2024-06-26,Álcool 70%,Fornecedor C,180,8.75,1575.0
+2024-09-24,Papel toalha,Fornecedor A,83,21.29,1767.07
+2024-03-25,Álcool 70%,Fornecedor A,81,10.15,822.15
+2024-08-25,Luvas descartáveis,Fornecedor C,113,22.44,2535.7200000000003
+2024-09-24,Detergente,Fornecedor B,139,12.1,1681.8999999999999
+2024-04-23,Papel toalha,Fornecedor A,116,21.14,2452.2400000000002
+2024-01-08,Uniforme (camiseta),Fornecedor A,110,39.57,4352.7
+2024-12-31,Álcool 70%,Fornecedor C,28,8.2,229.59999999999997
+2024-01-16,Luvas descartáveis,Fornecedor C,138,23.36,3223.68
+2024-06-06,Sacos de lixo,Fornecedor C,22,26.66,586.52
+2024-02-28,Detergente,Fornecedor B,137,12.93,1771.4099999999999
+2024-12-18,Papel toalha,Fornecedor A,34,20.25,688.5
+2024-05-12,Álcool 70%,Fornecedor B,198,8.8,1742.4
+2024-05-13,Álcool 70%,Fornecedor A,69,9.79,675.51
+2024-12-29,Álcool 70%,Fornecedor A,117,10.01,1171.17
+2024-05-10,Luvas descartáveis,Fornecedor A,85,27.03,2297.55
+2024-10-03,Álcool 70%,Fornecedor B,165,8.75,1443.75
+2024-06-11,Detergente,Fornecedor B,189,12.52,2366.2799999999997
+2024-12-03,Detergente,Fornecedor A,67,13.81,925.27
+2024-05-29,Papel toalha,Fornecedor A,26,19.93,518.18
+2024-12-12,Sacos de lixo,Fornecedor C,172,29.25,5031.0
+2024-03-06,Luvas descartáveis,Fornecedor A,177,28.54,5051.58
+2024-07-19,Álcool 70%,Fornecedor C,157,8.05,1263.8500000000001
+2024-12-08,Álcool 70%,Fornecedor A,137,10.48,1435.76
+2024-10-20,Papel toalha,Fornecedor B,152,18.3,2781.6
+2024-10-28,Sacos de lixo,Fornecedor C,151,28.96,4372.96
+2024-12-20,Álcool 70%,Fornecedor A,86,10.39,893.5400000000001
+2024-09-07,Detergente,Fornecedor C,160,11.79,1886.3999999999999
+2024-02-15,Papel toalha,Fornecedor C,47,16.57,778.79
+2024-02-04,Uniforme (camiseta),Fornecedor A,156,39.31,6132.360000000001
+2024-03-24,Uniforme (camiseta),Fornecedor C,122,31.05,3788.1
+2024-08-02,Luvas descartáveis,Fornecedor B,159,26.73,4250.07
+2024-10-01,Luvas descartáveis,Fornecedor C,37,24.76,916.12
+2024-03-03,Álcool 70%,Fornecedor A,82,10.64,872.48
+2024-10-01,Papel toalha,Fornecedor C,184,16.88,3105.9199999999996
+2024-11-12,Álcool 70%,Fornecedor B,173,8.81,1524.13
+2024-06-09,Luvas descartáveis,Fornecedor B,129,23.9,3083.1
+2024-11-04,Álcool 70%,Fornecedor A,196,10.47,2052.1200000000003
+2024-03-08,Uniforme (camiseta),Fornecedor B,17,35.97,611.49
+2024-03-26,Detergente,Fornecedor A,178,13.11,2333.58
