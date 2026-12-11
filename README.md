@@ -1,3 +1,5 @@
+
+<img width="1230" height="880" alt="dashboard" src="https://github.com/user-attachments/assets/9dd17726-da62-4ff1-8e35-7934f5029ce0" />
 # Análise de Compras e Redução de Custos
 
 Projeto de portfólio em Ciência de Dados que simula um ano de compras de
@@ -37,7 +39,7 @@ para que qualquer pessoa reproduza exatamente os mesmos resultados.
 ## Dashboard
 [Acesse o dashboard](https://datastudio.google.com/reporting/c1fee40a-f3cd-4cae-a6ec-b1dbd13be906 )
 
-![Dashboard](dashboard.png)
+<img width="1230" height="880" alt="dashboard" src="https://github.com/user-attachments/assets/9dd17726-da62-4ff1-8e35-7934f5029ce0" />.
 
 
 
