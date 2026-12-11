@@ -35,7 +35,7 @@ para que qualquer pessoa reproduza exatamente os mesmos resultados.
   uniformes, sacos de lixo e luvas.
 
 ## Dashboard
-[Acesse o dashboard]([https://datastudio.google.com/reporting/c1fee40a-f3cd-4cae-a6ec-b1dbd13be906])
+[Acesse o dashboard]([ https://datastudio.google.com/reporting/c1fee40a-f3cd-4cae-a6ec-b1dbd13be906 ])
 
 ![Dashboard]([nome-do-print].png)
 
