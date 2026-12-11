@@ -37,7 +37,9 @@ para que qualquer pessoa reproduza exatamente os mesmos resultados.
 ## Dashboard
 [Acesse o dashboard](https://datastudio.google.com/reporting/c1fee40a-f3cd-4cae-a6ec-b1dbd13be906 )
 
-![Dashboard]([nome-do-print].png)
+![Dashboard](dashboard.png)
+
+
 
 ## Limitações
 A economia é um **limite máximo teórico**. Na prática, é preciso avaliar prazo
